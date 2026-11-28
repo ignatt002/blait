@@ -169,7 +169,7 @@
           "count": 5
         }
       ],
-      "isTest": true
+      "isGenerator": true
     },
     "tarify-generator": {
       "title": "Генератор",
