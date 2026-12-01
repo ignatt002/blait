@@ -11,7 +11,9 @@
           "tarify-izuchaem-1-zadanie",
           "tarify-praktikuem-1-zadanie",
           "tarify-zakreplyaem",
-          "tarify-generator"
+          "tarify-generator",
+          "###Второе задание",
+          "tarify-izuchaem-2-zadanie"
         ],
         "id": "subtopic-1794985384804"
       }
@@ -188,6 +190,22 @@
         }
       ],
       "isGenerator": true
+    },
+    "tarify-izuchaem-2-zadanie": {
+      "title": "Изучаем 2 задание",
+      "path": "Тарифы / Изучаем 2 задание",
+      "tasks": [
+        {
+          "type": "theory",
+          "text": "Второе задание теория"
+        },
+        {
+          "text": "Теперь ты",
+          "generator": "tariffs",
+          "parts": [2],
+          "count": 4
+        }
+      ]
     }
   }
 }
