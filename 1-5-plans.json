@@ -16,7 +16,9 @@
           "tarify-izuchaem-2-zadanie",
           "tarify-nareshivaem-2-zadanie",
           "tarify-zakreplyaem-1",
-          "tarify-generator-1"
+          "tarify-generator-1",
+          "###Третье задание",
+          "tarify-izuchaem-3-zadanie"
         ],
         "id": "subtopic-1794985384804"
       }
@@ -291,6 +293,19 @@
         }
       ],
       "isGenerator": true
+    },
+    "tarify-izuchaem-3-zadanie": {
+      "title": "Изучаем 3 задание",
+      "path": "Тарифы / Изучаем 3 задание",
+      "tasks": [
+        {
+          "generator": "tariffs",
+          "sets": [
+            { "parts": [3], "count": 1 },
+            { "parts": [4], "count": 1 }
+          ]
+        }
+      ]
     }
   }
 }
